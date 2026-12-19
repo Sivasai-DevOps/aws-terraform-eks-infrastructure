@@ -1,0 +1,29 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Terraform variable files
+*.auto.tfvars
+*.auto.tfvars.json
+terraform.tfvars
+
+# Keep the example environment configuration
+!environments/dev/terraform.tfvars
+
+# Credentials
+*.pem
+*.key
+.aws/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
